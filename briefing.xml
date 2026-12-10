@@ -7,6 +7,23 @@
     <language>en-au</language>
     <atom:link href="https://hamioraz.github.io/feeds/briefing.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Weekend events – 12 Dec to 13 Dec 2026</title>
+      <link>https://hamioraz.github.io/feeds/</link>
+      <guid isPermaLink="false">weekend-events-2026-12-12</guid>
+      <pubDate>Thu, 10 Dec 2026 21:56:40 +0000</pubDate>
+      <description>&lt;p&gt;Weekend events, Mid North Coast NSW (Forster / Tuncurry / Nabiac), Sat 12 – Sun 13 Dec 2026.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;b&gt;Community Carols&lt;/b&gt; – Sat 5–8pm, Bruce St, Forster. Sausage sizzle from 5pm, carols from ~6pm; bring a chair. Family-friendly. &lt;a href="https://allevents.in/forster/carols/200031227628646"&gt;Source&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Santa's Toyshop raffle&lt;/b&gt; – Sat 1pm, Tuncurry Beach Bowling Club. Over $3,000 of toys to win. &lt;a href="https://allevents.in/forster/santas-toyshop-3000-worth-of-prizes/200031132894010"&gt;Source&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Sebastian Jones-Mazariegos&lt;/b&gt; – Sat 2:30–5:30pm, Wharf St Distillery, Forster. Acoustic covers on the waterfront. &lt;a href="https://allevents.in/forster/sebastian-jones-mazariegos-wharf-st-distillery/200031262710626"&gt;Source&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;R&amp;amp;B Bottomless Christmas Lunch&lt;/b&gt; – Sat 12:30–2:30pm, Si Senorita Forster. 7-course feast, 2hrs bottomless drinks, 90s–2000s R&amp;amp;B DJ. &lt;a href="https://allevents.in/forster/naughty-or-nice-randb-bottomless-christmas-lunch/200031131023554"&gt;Source&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;The Volt&lt;/b&gt; – Sat 8pm, Tanks Bar, Club Forster. Rock anthems covers night. &lt;a href="https://allevents.in/forster/the-volt-playing-the-tanks-bar-club-forster/200031254767523"&gt;Source&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;MVBMX Xmas Party&lt;/b&gt; – Sun 11am, Nabiac (~20 min from Forster). BMX club Christmas party; listing has little detail. &lt;a href="https://allevents.in/forster/mvbmx-xmas-party/200031224824740"&gt;Source&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Otherwise a quiet weekend locally – Sunday is light.&lt;/p&gt;
+</description>
+    </item>
+    <item>
       <title>Daily briefing – 11 Dec 2026</title>
       <link>https://hamioraz.github.io/feeds/</link>
       <guid isPermaLink="false">briefing-2026-12-11</guid>
@@ -307,6 +324,6 @@
       <pubDate>Mon, 23 Nov 2026 20:50:30 +0000</pubDate>
       <description>&lt;p&gt;Daily briefings will appear here from tomorrow morning.&lt;/p&gt;</description>
     </item>
-    <lastBuildDate>Thu, 10 Dec 2026 18:50:25 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 21:56:40 +0000</lastBuildDate>
   </channel>
 </rss>
