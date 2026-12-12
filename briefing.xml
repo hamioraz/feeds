@@ -7,6 +7,45 @@
     <language>en-au</language>
     <atom:link href="https://hamioraz.github.io/feeds/briefing.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Daily briefing – 13 Dec 2026</title>
+      <link>https://hamioraz.github.io/feeds/</link>
+      <guid isPermaLink="false">briefing-2026-12-13</guid>
+      <pubDate>Sat, 12 Dec 2026 18:45:01 +0000</pubDate>
+      <description>&lt;h2&gt;Mid North Coast&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Police are warning that counterfeit $50 and $100 notes are circulating in the Manning–Great Lakes area. Check notes before you accept them. (Headline only; paywalled.) &lt;a href="https://www.greatlakesadvocate.com.au/story/9407593/police-warn-of-counterfeit-50-and-100-notes-in-circulation/"&gt;Great Lakes Advocate&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Four boys have been arrested over a string of break-ins in Taree. (Headline only; paywalled.) &lt;a href="https://www.manningrivertimes.com.au/story/9407333/four-boys-arrested-in-taree-break-and-enter-investigations/"&gt;Manning River Times&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;MidCoast Council has confirmed New Year's Eve fireworks for both Taree and Forster. &lt;a href="https://www.midcoast.nsw.gov.au/Your-Council/Our-news/News-releases/Taree-and-Forster-will-light-up-for-New-Year%E2%80%99s"&gt;MidCoast Council&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Technology&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;PostHog was breached on 6–8 Dec. The attacker chained an MCP server flaw with a SQL injection and pulled 329 customers' AI API keys (250 Google, 26 OpenAI, 25 Anthropic) out of query logs. Rotate your keys if PostHog notifies you. &lt;a href="https://www.promptzone.com/nadia_pham/posthog-attack-exposes-329-ai-provider-keys-3684"&gt;PromptZone&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Maryland has declared a state of emergency after AI-driven cyberattacks knocked out the state's unemployment system. The National Guard has been called in to help. &lt;a href="https://bytebrief.ai/brief/2026-12-12"&gt;ByteBrief&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;OpenAI launched GPT-6.3 "Astra" for paid users on 11 Dec. The WSJ reports OpenAI missed its November revenue targets in almost every segment. &lt;a href="https://bytebrief.ai/brief/2026-12-12"&gt;ByteBrief&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Pop culture&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;North American presales for Avengers: Doomsday have passed US$150m ahead of its 18 Dec release. Tracking points to a US$270m domestic opening weekend. &lt;a href="https://zeitblatt.com/hottest-entertainment-celebrity-news-december-12-2026"&gt;Zeitblatt&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;The first full Sonic the Hedgehog 4 trailer drew 161m views in 24 hours, a record. Jim Carrey, Keanu Reeves and Idris Elba star, and it opens in March. &lt;a href="https://zeitblatt.com/hottest-entertainment-celebrity-news-december-12-2026"&gt;Zeitblatt&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Sunrise on the Reaping has made about US$288.7m domestically and has passed Mockingjay Part 2. &lt;a href="https://zeitblatt.com/hottest-entertainment-celebrity-news-december-12-2026"&gt;Zeitblatt&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Only Murders in the Building season 6 has moved the cast to London, with Olivia Colman, David Tennant and Tina Fey added. &lt;a href="https://zeitblatt.com/hottest-entertainment-celebrity-news-december-12-2026"&gt;Zeitblatt&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Rugby union&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;No Tests until 2027. The next Wallabies fixture is the Anzac Test in Brisbane on 25 Apr. The Bledisloe Cup is at Eden Park on Sat 7 Aug, kicking off 5:10pm Sydney time. The All Blacks play the Springboks on 10 and 17 Jul. &lt;a href="https://www.rugbypass.com/news/wallabies-news/"&gt;RugbyPass&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;All Blacks, a year out from the World Cup: they used close to 60 players in 2026 and finished the year with 10 first-choice players injured. About half of them will miss the 33-man squad, and Super Rugby form will decide the bubble spots. &lt;a href="https://www.espn.com/rugby/story/_/id/50745583/all-blacks-world-cup-squad-year-out"&gt;ESPN&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Cricket&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Perth Test, day 5 today. Australia are 4-185, just 84 ahead, after New Zealand made 480 (Nicholls 125, Blundell 100). Green and Inglis resume, and NZ are chasing their first Test win in Australia since Hobart 2011. &lt;a href="https://thesportsencounter.com/2026/12/12/perth-test-day-4-blundell-orourke-clayton-debut-record/"&gt;The Sports Encounter&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Jack Clayton's 144 and 65 (209 runs) is the most by an Australian on Test debut, passing Wessels' 208. Will O'Rourke (3-32) did the damage on day 4. Debutant spinner Rocchiccioli had scans on a right index finger injury. &lt;a href="https://www.vavel.com/en/cricket/2026/12/12/1283274-australia-vs-new-zealand-1st-test-day-4-live-black-caps-cricket-scorecard-wickets-and-updates.html"&gt;VAVEL&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;NRL&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Bradman Best is leaving the Knights and has signed a three-year deal with Parramatta from 2028. That's another blow to Newcastle after Saifiti's exit. &lt;a href="https://www.sen.com.au/news/2026/12/10/nrl-signings-2026-bradman-best-signs-with-parramatta-eels-agrees-to-three-year-deal-from-2028"&gt;SEN&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;
+</description>
+    </item>
+    <item>
       <title>Daily briefing – 12 Dec 2026</title>
       <link>https://hamioraz.github.io/feeds/</link>
       <guid isPermaLink="false">briefing-2026-12-12</guid>
@@ -359,6 +398,6 @@
       <pubDate>Mon, 23 Nov 2026 20:50:30 +0000</pubDate>
       <description>&lt;p&gt;Daily briefings will appear here from tomorrow morning.&lt;/p&gt;</description>
     </item>
-    <lastBuildDate>Fri, 11 Dec 2026 18:45:07 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 18:45:01 +0000</lastBuildDate>
   </channel>
 </rss>
