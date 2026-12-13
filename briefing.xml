@@ -7,6 +7,35 @@
     <language>en-au</language>
     <atom:link href="https://hamioraz.github.io/feeds/briefing.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Daily briefing – 14 Dec 2026</title>
+      <link>https://hamioraz.github.io/feeds/</link>
+      <guid isPermaLink="false">briefing-2026-12-14</guid>
+      <pubDate>Sun, 13 Dec 2026 18:45:04 +0000</pubDate>
+      <description>&lt;h2&gt;Mid North Coast news&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;ABC Mid North Coast: First Nations mums forced to give birth away from country are backing a new national road map calling for Indigenous-led birthing-on-country care in all Australian hospitals. Nothing else new turned up in the local outlets in the last 24 hours. &lt;a href="https://www.abc.net.au/news/2026-12-13/new-roadmap-calls-for-birthing-on-country-model-indigenous-women/107422074"&gt;ABC&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Technology&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;According to UK firm Infrawatch, Chinese-speaking hackers used an AI framework (likely "ARTEX") to backdoor 81 US government servers in under 13 hours on 9–10 Dec, a day after Microsoft patched the flaw they used. The servers include 7 federal agencies and 3 federal courts, and the hackers got full control of 31. &lt;a href="https://www.anews.com.tr/asia/2026/12/13/chinese-speaking-hackers-breach-81-us-government-servers-using-ai-tools-study"&gt;Anadolu&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Group-IB says an autonomous AI agent ran inside an unnamed financial firm for 54 hours and reached 15.6m records. AI-driven intrusions hit 54 financial organisations between August and early December, up from one in the first half of the year. &lt;a href="https://cybersecuritynews.com/ai-agent-breach-financial-firms/"&gt;Cyber Security News&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Pop culture&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Avengers: Doomsday presales have passed US$400m worldwide, up from $150m reported earlier. The world premiere is in LA today (US time), and it opens 18 Dec. &lt;a href="https://zeitblatt.com/hottest-entertainment-celebrity-news-december-13-2026"&gt;Zeitblatt&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Dune: Part Three also opens 18 Dec and is tracking at US$91–109m domestically, a franchise best. It has three weeks of IMAX exclusivity. &lt;a href="https://zeitblatt.com/hottest-entertainment-celebrity-news-december-13-2026"&gt;Zeitblatt&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;The first Spider-Man: Beyond the Spider-Verse trailer drew 272.5m views in 24 hours, a record for an animated film. The film is out June 2027. &lt;a href="https://zeitblatt.com/hottest-entertainment-celebrity-news-december-13-2026"&gt;Zeitblatt&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;The live-action How to Train Your Dragon 2 trailer is out, with Cate Blanchett as Valka. It opens 11 June 2027. &lt;a href="https://zeitblatt.com/hottest-entertainment-celebrity-news-december-13-2026"&gt;Zeitblatt&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Sport&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Rugby union: There are no Wallabies or All Blacks Tests until 2027. Next up are the Anzac Test in Brisbane on 25 Apr and the Bledisloe at Eden Park on 7 Aug at 5:10pm Sydney time. Mark Nawaqanitawase scored a try and was man of the match on debut as Saitama Wild Knights beat Urayasu 76-7 in Japan. Talk continues that he could switch to Fiji. &lt;a href="https://au.news.yahoo.com/nawaqanitawase-makes-mark-japanese-rugby-083304592.html"&gt;AAP/Yahoo&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Cricket: The Perth Test was drawn. Alex Carey and Pat Cummins stonewalled from 6-255 on day 5, with Cummins on 8 off 102 balls at tea, and saw Australia to safety after NZ's 480. The second Test starts Boxing Day (26 Dec) at 10:30am. &lt;a href="https://www.cricinfo.com/series/new-zealand-in-australia-2026-27-1528680/australia-vs-new-zealand-1st-test-1528711/match-report"&gt;ESPNcricinfo&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;NRL: Nothing new in the last 24 hours. Munster's Storm exit to Souths is now formally confirmed but was already known. &lt;a href="https://www.espn.com.au/nrl/story/_/id/50717843/cameron-munster-depart-storm-rabbitohs"&gt;ESPN&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+    </item>
+    <item>
       <title>Daily briefing – 13 Dec 2026</title>
       <link>https://hamioraz.github.io/feeds/</link>
       <guid isPermaLink="false">briefing-2026-12-13</guid>
@@ -398,6 +427,6 @@
       <pubDate>Mon, 23 Nov 2026 20:50:30 +0000</pubDate>
       <description>&lt;p&gt;Daily briefings will appear here from tomorrow morning.&lt;/p&gt;</description>
     </item>
-    <lastBuildDate>Sat, 12 Dec 2026 18:45:01 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 18:45:04 +0000</lastBuildDate>
   </channel>
 </rss>
