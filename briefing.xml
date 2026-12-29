@@ -7,6 +7,43 @@
     <language>en-au</language>
     <atom:link href="https://hamioraz.github.io/feeds/briefing.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Daily briefing – 30 Dec 2026</title>
+      <link>https://hamioraz.github.io/feeds/</link>
+      <guid isPermaLink="false">briefing-2026-12-30</guid>
+      <pubDate>Tue, 29 Dec 2026 18:44:45 +0000</pubDate>
+      <description>&lt;h2&gt;Mid North Coast&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Kundle Kundle's iQRenew soft plastics plant near Taree could close. It's running at 14% capacity after the REDcycle stockpile ran out, only 97 tonnes came in during November, and staff are down from 30 on 5.5 days a week to 5 on two days. &lt;a href="https://www.abc.net.au/news/2026-12-27/soft-plastics-recycling-centre-risk-closure-material-shortage/107497982"&gt;ABC&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;No other new local stories in the last 24 hours. The Sophia Nash (13) appeal from Taree police has no public update yet; call Taree Police or Crime Stoppers on 1800 333 000. &lt;a href="https://www.miragenews.com/police-appeal-to-locate-teen-missing-from-taree-1800285/"&gt;NSW Police via Mirage&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Technology&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Google says an attacker used a compromised employee credential to get into a standalone cloud test environment over 24–25 Dec and copied code for two Gemini 4 models (Hydrogen and Carbon). Google says customer, user and training data weren't touched, that it's working with law enforcement, and that this is part of wider attempts to steal model code from AI labs. &lt;a href="https://www.infosectoday.io/google-confirms-hackers-stole-gemini-4-ai-model-code-in-christmas-cyberattack/"&gt;Infosec Today&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Pop culture&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;21 people were killed in a stampede in Yaoundé, Cameroon, as fans headed to a concert on French rapper Tiakola's African tour. &lt;a href="https://www.abc.net.au/news/2026-12-28/people-killed-injured-in-concert-stampede-cameroon/107539866"&gt;ABC&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Gary Lightbody explains how Kylie Minogue fixed a problem on Snow Patrol's new record. &lt;a href="https://www.abc.net.au/news/2026-12-29/snow-patrol-kylie-minogue-gary-lightbody-interview-these-alarms/107511044"&gt;ABC&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;A Katie Price TikTok "day in the life" video has passed 22 million views and comments are switched off, after fans reacted to her latest cosmetic work. &lt;a href="https://www.realitytea.com/2026/12/29/katie-price-latest-implants-fans-horrified/"&gt;Reality Tea&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;ABC's look back at the public figures and celebrities who died in 2026. &lt;a href="https://www.abc.net.au/news/2026-12-29/public-figures-celebrities-who-died-2026/107389428"&gt;ABC&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Rugby union&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Wallabies lock Nick Frost (27, 38 Tests) leaves the Brumbies after the 2027 Super Rugby season for a four-year deal with Lyon. He didn't get a Test under Schmidt or Kiss this year. Jack Goodhue and Tom Staniforth are also reported to be moving. &lt;a href="https://m.dongqiudi.com/en/news/532172"&gt;Planet Rugby via Dongqiudi&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;No Wallabies or All Blacks Tests before Anzac Day (25 Apr). Wallabies camp starts 8 Jan, and the Bledisloe is on 7 Aug.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Cricket&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Boxing Day Test, final day today: Australia are 4/233 in their second innings, 87 ahead of NZ (374). Steve Smith (unbeaten 50+) and Josh Inglis turned it around, and Jack Clayton fell cheaply again. Australia need quick runs to set a target, NZ need early wickets with the new ball, and NZ lead the series 1-0. &lt;a href="https://www.abc.net.au/news/2026-12-29/australia-new-zealand-boxing-day-test-day-four-analysis/107542982"&gt;ABC&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;South Africa beat England by 191 runs at Centurion inside four days to level the series 1-1. Rabada and Nortje took 4-59 each as England were all out for 217 chasing 409, and the Cape Town decider starts 3 Jan. &lt;a href="https://www.archyde.com/south-africa-beat-england-191-runs-centurion-level-series/"&gt;Archyde&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;NRL&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;The Dolphins have locked a player on a long-term contract after weeks of departures; the Eels have lost a young gun to the Bulldogs for 2027; and there's a reported timeline for a Mark Nawaqanitawase return to the Roosters after his rugby World Cup stint. &lt;a href="https://www.zerotackle.com/rugby-league-news-rumours-player-movements-signings-contracts/"&gt;Zero Tackle&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+    </item>
+    <item>
       <title>Daily briefing – 29 Dec 2026</title>
       <link>https://hamioraz.github.io/feeds/</link>
       <guid isPermaLink="false">briefing-2026-12-29</guid>
@@ -665,6 +702,6 @@
       <pubDate>Mon, 23 Nov 2026 20:50:30 +0000</pubDate>
       <description>&lt;p&gt;Daily briefings will appear here from tomorrow morning.&lt;/p&gt;</description>
     </item>
-    <lastBuildDate>Mon, 28 Dec 2026 23:06:20 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 18:44:45 +0000</lastBuildDate>
   </channel>
 </rss>
