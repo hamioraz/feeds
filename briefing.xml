@@ -7,6 +7,36 @@
     <language>en-au</language>
     <atom:link href="https://hamioraz.github.io/feeds/briefing.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Daily briefing – 1 Jan 2027</title>
+      <link>https://hamioraz.github.io/feeds/</link>
+      <guid isPermaLink="false">briefing-2027-01-01</guid>
+      <pubDate>Thu, 31 Dec 2026 18:46:20 +0000</pubDate>
+      <description>&lt;h2&gt;Mid North Coast&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Flood recovery: MidCoast Council has now lodged its final roads and bridges claims from the May 2025 floods, $320m across 96 packages (4,738 sites on 760 roads). It's still chasing about $49m for parks, foreshores and water/sewer, including $15m for the Taree foreshore wall and $6.5m for the Wingham water main. Mayor Alan Tickle wants residents to lobby MPs Alison Penfold and Tanya Thompson. &lt;a href="https://nctimes.com.au/2026/12/31/midcoasts-flood-bill-roads-lodged-49m-still-sought"&gt;North Coast Times&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;The Great Lakes Advocate has published its top five local stories of 2026. &lt;a href="https://www.greatlakesadvocate.com.au/story/9410284/great-lakes-year-in-review-the-top-five-stories-of-2026/"&gt;Great Lakes Advocate&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Technology&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Woolworths says the cyberattack that shut its online shopping cost about A$1bn in December sales (A$860m in Australian food, A$80m at Big W). A database holding 14 million customers' details was breached, and online shopping isn't expected back until late January. &lt;a href="https://ca.finance.yahoo.com/news/australian-supermarket-giant-woolworths-says-013905762.html"&gt;BBC via Yahoo&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Anthropic has confirmed it was also targeted, unsuccessfully, around the time Google's Gemini 4 code was stolen on 24–25 Dec. Dario Amodei says security will be Anthropic's top priority in 2027. &lt;a href="https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/"&gt;BleepingComputer&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;A Christmas wave of AI-enabled attacks hit Asia. Singapore raised its threat alert after 33 incidents, including a Changi Airport breach exposing about 1.7m passengers' passport data and a Maybank web-banking hack (S$227k stolen). &lt;a href="https://fortune.com/2026/12/31/ai-cyberattacks-asia-banks-hospitals-airports-christmas/"&gt;Fortune&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Pop culture&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Sydney NYE: about 1 million people were expected on the harbour, with more than 9 tonnes of fireworks. Mrs Macquaries Point was nearly full by 11:45am, and storms were forecast for the evening. &lt;a href="https://www.abc.net.au/news/2026-12-31/australia-celebrates-events-fireworks-for-2026-27-new-years-eve/107544430"&gt;ABC&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;ICEHOUSE headlined the ABC's harbour concert, with Casey Donovan, Genesis Owusu and Lime Cordiale; it's on iview if you missed it. &lt;a href="https://www.tvcentral.com.au/free-to-air/abc-news/abc-new-years-eve-2026-icehouse-sydney-fireworks/"&gt;TV Central&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Sport&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Rugby union: quiet. Wallabies camp 8 Jan; next Tests are Anzac Day (25 Apr) and Bledisloe (7 Aug), kick-off times TBC.&lt;/li&gt;
+&lt;li&gt;Cricket: the 4th Test v NZ starts Mon 4 Jan at the SCG. Starc and Renshaw are expected back from hamstring injuries in an unchanged 16, with Boland and Morris likely to miss. Australia must win to keep the Trans-Tasman Trophy it has held since 1993. Tom Latham says NZ have "a lot of gas" left, and Nathan Smith, the series' top wicket-taker, may back up. &lt;a href="https://www.abc.net.au/news/2026-12-31/australia-new-zealand-black-caps-scg-test-starc-renshaw/107547478"&gt;ABC&lt;/a&gt; · &lt;a href="https://au.headtopics.com/news/australia-to-name-same-16-man-squad-for-fourth-test-as-91157106"&gt;Fox via Headtopics&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Cricket: England may move Root and Brook up the order to fix their No.3 problem for the Cape Town decider (from 3 Jan, series 1-1). &lt;a href="https://world-today-journal.com/england-discuss-moving-root-brook-higher-deciding-cape-town/"&gt;World Today Journal&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;NRL: Tom Burgess, the last of the Burgess brothers, has confirmed an immediate move to a new club to finish his career. &lt;a href="https://www.zerotackle.com/"&gt;Zero Tackle&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+    </item>
+    <item>
       <title>Daily briefing – 31 Dec 2026</title>
       <link>https://hamioraz.github.io/feeds/</link>
       <guid isPermaLink="false">briefing-2026-12-31</guid>
@@ -744,6 +774,6 @@
       <pubDate>Mon, 23 Nov 2026 20:50:30 +0000</pubDate>
       <description>&lt;p&gt;Daily briefings will appear here from tomorrow morning.&lt;/p&gt;</description>
     </item>
-    <lastBuildDate>Wed, 30 Dec 2026 18:45:19 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 18:46:20 +0000</lastBuildDate>
   </channel>
 </rss>
