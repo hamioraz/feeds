@@ -7,6 +7,21 @@
     <language>en-au</language>
     <atom:link href="https://hamioraz.github.io/feeds/briefing.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Weekend events – 1 Jan to 3 Jan 2027</title>
+      <link>https://hamioraz.github.io/feeds/</link>
+      <guid isPermaLink="false">weekend-events-2027-01-02</guid>
+      <pubDate>Thu, 31 Dec 2026 21:56:39 +0000</pubDate>
+      <description>&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Iconic Seaside Market&lt;/strong&gt; – Sat 2 Jan, from 8:30am, John Wright Park, Tuncurry. Welcome-to-2027 waterfront market with local stalls. Family-friendly. &lt;a href="https://allevents.in/forster/january-2nd-iconic-seaside-market-john-wright-park-tuncurry-nsw-2428/200031404709425"&gt;Details&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Misfit Markets&lt;/strong&gt; – Sat 2 &amp;amp; Sun 3 Jan, 9am–4pm, Tuncurry Memorial Hall. Two-day indoor market, $2 entry. &lt;a href="https://allevents.in/forster/misfit-markets/200031404709525"&gt;Details&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Sebastian Jones-Mazariegos live&lt;/strong&gt; – Sat 2 Jan, 2:30–5:30pm, Wharf St Distillery, Forster. Laid-back acoustic set on the waterfront. &lt;a href="https://allevents.in/forster/sebastian-jones-mazariegos-wharf-st-distillery/200031401209856"&gt;Details&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;How to Draw a Dinosaur&lt;/strong&gt; – Fri 1 to Sun 3 Jan, 10am–5pm, Newcastle Museum (about 2 hrs south). Free all-ages exhibition on reconstructing dinosaurs from fossils. Family-friendly. &lt;a href="https://newcastlemuseum.com.au/exhibitions-events/exhibitions/how-to-draw-a-dinosaur"&gt;Details&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Illuminate&lt;/strong&gt; – Fri 1 to Sun 3 Jan, Newcastle Museum (same trip). Hands-on light-science exhibition, from $5 kids / $10 adults. Family-friendly. &lt;a href="https://newywithkids.com.au/whats-on-january/"&gt;Details&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Quiet weekend locally after New Year's; markets in Tuncurry are the main draw.&lt;/p&gt;
+</description>
+    </item>
+    <item>
       <title>Daily briefing – 1 Jan 2027</title>
       <link>https://hamioraz.github.io/feeds/</link>
       <guid isPermaLink="false">briefing-2027-01-01</guid>
@@ -774,6 +789,6 @@
       <pubDate>Mon, 23 Nov 2026 20:50:30 +0000</pubDate>
       <description>&lt;p&gt;Daily briefings will appear here from tomorrow morning.&lt;/p&gt;</description>
     </item>
-    <lastBuildDate>Thu, 31 Dec 2026 18:46:20 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 21:56:39 +0000</lastBuildDate>
   </channel>
 </rss>
