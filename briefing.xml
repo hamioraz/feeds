@@ -7,6 +7,37 @@
     <language>en-au</language>
     <atom:link href="https://hamioraz.github.io/feeds/briefing.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Daily briefing – 2 Jan 2027</title>
+      <link>https://hamioraz.github.io/feeds/</link>
+      <guid isPermaLink="false">briefing-2027-01-02</guid>
+      <pubDate>Fri, 01 Jan 2027 18:49:26 +0000</pubDate>
+      <description>&lt;h2&gt;Mid North Coast&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Back-to-back storms on 30 and 31 Dec left about 8,000 Essential Energy customers without power on New Year's Day, with Wingham the worst hit (about 4,300 homes). Taree had gusts of up to 95 km/h and Blooms Florist's roof was folded in half. About 4,400 customers across northern NSW were expected to stay off overnight into today. &lt;a href="https://www.abc.net.au/news/2027-01-01/wingham-taree-storm-damage-leaves-many-without-power/107549518"&gt;ABC&lt;/a&gt; · &lt;a href="https://watchers.news/2027/01/01/northern-nsw-storms-power-outages/"&gt;The Watchers&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Technology&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;"Cyber winter": CrowdStrike logged 457 AI-enabled attacks in November, up from 5 in July. Palo Alto's incident-response caseload has roughly quadrupled. &lt;a href="https://www.yahoo.com/news/world/articles/cyber-winter-experts-warn-ai-120000893.html"&gt;CBS/Yahoo&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Italy's CSE, a bank IT provider serving 223 banks, has paused online services until 4 Jan after a Christmas cyberattack. At least 18 banks in six European countries have restricted services. &lt;a href="https://killtheai.com/news/top-10-ai-news-today-january-1-2027/"&gt;KillTheAI roundup&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Boswell v. Anthropic was filed in San Francisco on 30 Dec over Claude Desktop device checks. Anthropic says the test ran from 15 to 27 Dec on fewer than 10% of individual accounts. &lt;a href="https://killtheai.com/news/top-10-ai-news-today-january-1-2027/"&gt;KillTheAI roundup&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Pop culture&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;ABC's NYE broadcast reached 4.6 million viewers, with the fireworks dominating ratings. &lt;a href="https://tvblackbox.com.au/page/2027/01/01/abc-new-years-eve-tv-ratings-2026-sydney-fireworks/"&gt;TV Blackbox&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Molly Meldrum: Thanks for the Music airs tonight (2 Jan) on ABC. &lt;a href="https://www.tvcentral.com.au/free-to-air/abc-news/molly-meldrum-thanks-for-the-music-abc/"&gt;TV Central&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;The Stranger Things finale screened in cinemas with more than 1.1m reservations across 620+ US/Canada theatres. Andy Cohen got engaged to Kevin Sobieski on NYE. Avengers: Doomsday is at US$700m domestic after 13 days. &lt;a href="https://zeitblatt.com/entertainment-celebrity-news-january-1-2027-zeitblatt"&gt;Zeitblatt&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;The Australian Open's AO Live music program has added acts, including a second RuPaul show. &lt;a href="https://ausopen.com/articles/news/two-new-shows-added-stacked-ao-live-2027-program-topcourt-plus-second-show-rupaul"&gt;AusOpen&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Sport&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;b&gt;Rugby union:&lt;/b&gt; Quiet. Wallabies camp 8 Jan; next Tests Anzac Day 25 Apr and Bledisloe 7 Aug (kick-offs TBC).&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Cricket:&lt;/b&gt; SCG decider starts 4 Jan with NZ 1-0 up. Cummins says Starc and Renshaw are "tracking pretty well"; if Renshaw returns, Weatherald drops out. The India tour squad is named during the Test and flies out 9 Jan. &lt;a href="https://www.crictracker.com/starc-and-renshaw-on-track-for-sydney-as-selection-calls-for-india-loom/"&gt;CricTracker&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Cricket:&lt;/b&gt; SA v England decider at Cape Town starts 3 Jan, series 1-1. &lt;a href="https://thepakistanconnect.com/south-africa-vs-england-3rd-test/"&gt;Pakistan Connect&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;NRL:&lt;/b&gt; Casualty ward. Luke Brooks (ACL) is on track for Manly's Round 1 against the Bears in Perth. Isaah Yeo (pec) will miss Penrith's opening weeks. Bronson Xerri (ACL) is out until 2028, and Jeral Skelton (Achilles) will miss most of 2027. &lt;a href="https://www.nrl.com/news/2027/01/01/2027-nrl-casualty-ward-young-brooks-on-track-for-round-1/"&gt;NRL.com&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+    </item>
+    <item>
       <title>Weekend events – 1 Jan to 3 Jan 2027</title>
       <link>https://hamioraz.github.io/feeds/</link>
       <guid isPermaLink="false">weekend-events-2027-01-02</guid>
@@ -789,6 +820,6 @@
       <pubDate>Mon, 23 Nov 2026 20:50:30 +0000</pubDate>
       <description>&lt;p&gt;Daily briefings will appear here from tomorrow morning.&lt;/p&gt;</description>
     </item>
-    <lastBuildDate>Thu, 31 Dec 2026 21:56:39 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 18:49:26 +0000</lastBuildDate>
   </channel>
 </rss>
